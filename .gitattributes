@@ -1,0 +1,37 @@
+# iOS specific
+*.pbxproj -text merge=union
+*.xcworkspacedata -text merge=union
+*.xcscheme -text merge=union
+*.storyboard -text merge=union
+
+# C/C++ source files
+*.c text
+*.cpp text
+*.h text
+*.hpp text
+*.m text
+*.mm text
+
+# Swift source files
+*.swift text
+
+# Metal shaders
+*.metal text
+
+# Documentation
+*.md text
+
+# Build files
+*.plist text
+*.entitlements text
+
+# Binary files
+*.gguf binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Archives
+*.zip binary
+*.tar.gz binary
